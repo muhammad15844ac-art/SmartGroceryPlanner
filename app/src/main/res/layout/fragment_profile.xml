@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Your profile" android:textColor="@color/ink"
+        android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Manage your planner preferences."
+        android:textColor="@color/muted" android:layout_marginTop="5dp" />
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="22dp" app:cardCornerRadius="18dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="18dp">
+            <TextView android:text="👤  Grocery Planner" android:textSize="19sp"
+                android:textStyle="bold" android:textColor="@color/ink"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <TextView android:text="Home cook • Fresh food fan" android:textSize="14sp"
+                android:textColor="@color/muted" android:layout_marginTop="5dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="⚙  Preferences
+
+🔔  Notifications
+
+🌱  Dietary preferences
+
+❓  Help & support"
+        android:textColor="@color/ink" android:textSize="16sp"
+        android:lineSpacingExtra="12dp" android:layout_marginTop="24dp" />
+</LinearLayout>

@@ -1,0 +1,35 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Good food starts here 🥑" android:textColor="@color/ink"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Plan your shop, one fresh choice at a time."
+            android:textColor="@color/muted" android:textSize="14sp" android:layout_marginTop="5dp" />
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" app:cardBackgroundColor="@color/green_light"
+            app:cardCornerRadius="18dp" xmlns:app="http://schemas.android.com/apk/res-auto">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="YOUR SHOPPING LIST" android:textColor="@color/green_dark"
+                    android:textStyle="bold" android:textSize="12sp" />
+                <TextView android:id="@+id/txt_item_count" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="6 items to pick up"
+                    android:textColor="@color/ink" android:textSize="22sp" android:textStyle="bold"
+                    android:layout_marginTop="5dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Shop by category" android:textColor="@color/ink"
+            android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/category_list" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</ScrollView>
